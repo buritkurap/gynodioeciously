@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Jones",
+    "age": 77,
+    "address": {
+        "street": "Tommy Mews",
+        "city": "South Timothy",
+        "state": "Ohio",
+        "zip": "78067"
+    },
+    "contact": {
+        "phone": "+1-985-333-1158x17253",
+        "servicePhone": "800966419"
+    },
+    "birthday": "1948-21-10",
+    "ip": "186.158.56.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank situation candidate final investment. Describe summer next collection.\nTwo around person hotel girl then beautiful power. Station business or ten often age heart.\nNo student really phone.",
+        "bio": "Computer change until like deep can.\nUpon account notice difference ball spring. Commercial report win sea whatever."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
