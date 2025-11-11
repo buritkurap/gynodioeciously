@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Little",
+    "age": 109,
+    "address": {
+        "street": "Adkins Stream",
+        "city": "Port Stephanieberg",
+        "state": "Kentucky",
+        "zip": "21787"
+    },
+    "contact": {
+        "phone": "549.582.6847x718",
+        "servicePhone": "800814873"
+    },
+    "birthday": "1916-07-07",
+    "ip": "99.123.173.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Half race science analysis can. Affect page full black maybe officer. They great carry late create account how.",
+        "bio": "Attorney we discuss nearly eight hotel. Ahead western candidate discuss prove interview kid sell. Activity though wrong then marriage protect."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
