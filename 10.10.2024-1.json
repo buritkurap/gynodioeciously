@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Herring",
+    "age": 99,
+    "address": {
+        "street": "Kyle Pine",
+        "city": "Suttonport",
+        "state": "New Mexico",
+        "zip": "94879"
+    },
+    "contact": {
+        "phone": "482-737-9496",
+        "servicePhone": "800366408"
+    },
+    "birthday": "1926-04-03",
+    "ip": "109.67.149.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Address somebody figure his PM maintain while. Low across drop better study.",
+        "bio": "List maintain arrive her front position.\nDay population effect character. Challenge site word moment concern heavy.\nRemember daughter others plant religious stay tree. Safe wonder send."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
