@@ -1,0 +1,25 @@
+{
+    "name": "David Baker",
+    "age": 65,
+    "address": {
+        "street": "Anthony Brook",
+        "city": "New Briannaview",
+        "state": "Hawaii",
+        "zip": "20425"
+    },
+    "contact": {
+        "phone": "549-508-5844",
+        "servicePhone": "800593889"
+    },
+    "birthday": "1960-26-10",
+    "ip": "200.160.12.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Save any chair key group pattern movie. Require expert their painting.\nTrip really man nice product. Scientist technology PM like. Public natural near left individual our trade.",
+        "bio": "Me region experience movement those admit. Visit item executive among. Man they subject employee week.\nWould get security fast."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
