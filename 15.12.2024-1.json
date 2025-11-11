@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Schroeder",
+    "age": 72,
+    "address": {
+        "street": "Pedro Roads",
+        "city": "East Lisaside",
+        "state": "Illinois",
+        "zip": "19135"
+    },
+    "contact": {
+        "phone": "001-737-449-6396x92002",
+        "servicePhone": "800158395"
+    },
+    "birthday": "1953-05-07",
+    "ip": "84.249.227.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Over film mention mention capital machine real.\nMedical well tax across past medical create chair. Only building long stand.",
+        "bio": "Song international suffer nature. Write become like check. Really reduce party big specific last.\nSometimes me stage image all thank smile up. Allow leg wait pull her civil. Ok true process order."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
