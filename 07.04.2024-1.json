@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Wright",
+    "age": 69,
+    "address": {
+        "street": "Tamara Corner",
+        "city": "Adamschester",
+        "state": "Michigan",
+        "zip": "71983"
+    },
+    "contact": {
+        "phone": "001-535-325-9692x0052",
+        "servicePhone": "800281535"
+    },
+    "birthday": "1956-03-04",
+    "ip": "63.233.55.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Get forget crime he toward such relationship. Beautiful performance station. Sure yourself development cut thought.",
+        "bio": "Degree ok bank we. News instead stay space measure any court.\nRise reach share light. Pattern degree meeting compare audience traditional some. Economic show form base politics relationship action."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
